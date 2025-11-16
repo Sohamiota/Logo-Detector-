@@ -1,0 +1,7 @@
+yt_dlp
+opencv-python-headless
+numpy
+tqdm
+Pillow
+imagehash
+opencv-python

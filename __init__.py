@@ -1,0 +1,1 @@
+"""youtube_image_detector package init"""
